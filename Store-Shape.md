@@ -1,7 +1,7 @@
 STORE SHAPE
 
-store = {
-  session: {},
+store = { 
+session: {},
   spots: {
     allSpots: {
       [spotId]: {
