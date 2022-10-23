@@ -1,4 +1,4 @@
- STORE SHAPE
+ REDUX STORE SHAPE
 
     store = {
     session: {},
