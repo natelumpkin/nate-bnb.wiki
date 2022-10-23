@@ -1,42 +1,40 @@
-STORE SHAPE
+ STORE SHAPE
 
-store = { 
-session: {},
-  spots: {
-    allSpots: {
-      [spotId]: {
-        spotData,
-      },
-    },
-    singleSpot: {
-      spotData,
-      SpotImages: [imagesData],
-      Owner: {
-        ownerData,
-      },
-    },
-  },
-  reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
+    store = {
+    session: {},
+        spots: {
+          allSpots: {
+            [spotId]: {
+              spotData,
+          },
         },
-        ReviewImages: [imagesData],
-      },
-    },
-    user: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        Spot: {
+        singleSpot: {
           spotData,
+          SpotImages: [imagesData],
+          Owner: {
+            ownerData,
+          },
         },
-        ReviewImages: [imagesData],
       },
-    },
-  },
-};
+      reviews: {
+        spot: {
+          [reviewId]: {
+            reviewData,
+            User: {
+              userData,
+            },
+          },
+        },
+        user: {
+          [reviewId]: {
+            reviewData,
+            User: {
+              userData,
+            },
+            Spot: {
+              spotData,
+            },
+          },
+        },
+      },
+    };
