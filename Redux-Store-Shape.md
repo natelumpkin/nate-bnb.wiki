@@ -1,12 +1,16 @@
  REDUX STORE SHAPE
 
     store = {
-    session: {},
-        spots: {
-          allSpots: {
-            [spotId]: {
-              spotData,
-          },
+      session: {
+        user: {
+          userData
+        }
+      },
+      spots: {
+        allSpots: {
+          [spotId]: {
+             spotData,
+           },
         },
         singleSpot: {
           spotData,
@@ -15,6 +19,11 @@
             ownerData,
           },
         },
+        userSpots: {
+          [spotId]: {
+             spotData
+          }
+        }
       },
       reviews: {
         spot: {
@@ -23,6 +32,7 @@
             User: {
               userData,
             },
+            reviewImages: [reviewImageData]
           },
         },
         user: {
@@ -34,6 +44,7 @@
             Spot: {
               spotData,
             },
+            reviewImages: [reviewImageData]
           },
         },
       },
